@@ -498,3 +498,6 @@ main .frame img{filter:sepia(.1) saturate(1.04) contrast(1.02)}
 html:not(.js) .counter__panels{display:grid;gap:var(--s7)}
 html:not(.js) .panel{grid-area:auto}
 html:not(.js) .tabs,html:not(.js) .rot-pause{display:none}
+/* r18: pickup address in the order sheet links to Google Maps */
+.sheet__facts dd a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.sheet__facts dd a:hover,.sheet__facts dd a:focus-visible{color:var(--bissap)}
